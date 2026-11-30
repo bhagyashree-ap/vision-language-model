@@ -1,0 +1,4 @@
+,R@1 (%),R@5 (%),R@10 (%),zero-shot acc (%)
+M1: ResNet18 + DistilBERT,12.4,35.1,49.4,74.1
+M2: ResNet50 + DistilBERT,11.5,32.3,46.0,78.7
+M3: ResNet50 + BERT-base,13.1,36.0,50.3,72.7
