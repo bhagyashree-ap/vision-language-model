@@ -47,7 +47,7 @@
 - Trained image and text encoders with projection heads mapping features into a shared 256 dimensional embedding space.
 - Implemented symmetric soft-target contrastive learning using image-image and text-text similarity.
 - Evaluated image-text retrieval using Recall@1, Recall@5 and Recall@10, alongside zero-shot classification across six image categories.
-- Achieved 13.1% Recall@1, 36.0% Recall@5, and 50.3% Recall@10 with ResNet50 + BERT-base.
+- Achieved 13.1% Recall@1, 36.0% Recall@5 and 50.3% Recall@10 with ResNet50 + BERT-base.
 - Achieved 78.7% zero-shot classification accuracy with ResNet50 + DistilBERT.
 - Compared encoder scaling and text representation, revealing trade-offs between retrieval performance and zero-shot accuracy.
 - Visualized top-5 image retrieval results with cosine similarity scores for natural-language queries.
@@ -66,3 +66,6 @@ Takeaway: A larger encoder did not consistently improve every metric. ResNet50 +
 Overview of the dual encoder contrastive learning architecture mapping image and text inputs into a shared 256D embedding space for retrieval and zero-shot classification:
 <img width="768" height="512" alt="image" src="https://github.com/user-attachments/assets/a13c4ddd-d07d-434a-aca3-9a9d4c8b48fc" />
 
+## Acknowledgments
+* Radford et al., [*Learning Transferable Visual Models From Natural Language Supervision*](https://arxiv.org/abs/2103.00020) (OpenAI CLIP)
+* Built with `PyTorch`, `timm` and `Hugging Face Transformers`
